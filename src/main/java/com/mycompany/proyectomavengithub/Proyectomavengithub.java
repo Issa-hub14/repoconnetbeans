@@ -12,5 +12,6 @@ public class Proyectomavengithub {
     public static void main (String[] args){
         System.out.println("Hello word");
         System.out.println("esto es un cambio");
+        System.out.println("esto es otro cambio");
     }
 }
